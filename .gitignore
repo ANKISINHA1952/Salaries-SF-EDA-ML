@@ -1,0 +1,11 @@
+# Virtual environment
+.venv/
+
+# macOS
+.DS_Store
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Large raw data (optional if needed)
+data/*.csv
